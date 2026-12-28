@@ -1,272 +1,559 @@
----
-title: Installing the GitHub Copilot extension in your environment
-shortTitle: Install Copilot extension
-intro: To use {% data variables.product.prodname_copilot_short %} in your preferred coding environment, follow the steps for your chosen IDE.
-versions:
-  feature: copilot
-defaultTool: vscode
-redirect_from:
-  - /copilot/configuring-github-copilot/installing-the-github-copilot-extension-in-your-environment
-  - /copilot/managing-copilot/configure-personal-settings/installing-the-github-copilot-extension-in-your-environment
-  - /copilot/how-tos/personal-settings/installing-the-github-copilot-extension-in-your-environment
-  - /copilot/how-tos/set-up/installing-the-github-copilot-extension-in-your-environment
-  - /copilot/how-tos/set-up/install-copilot-extension
-contentType: how-tos
-category:
-  - Configure Copilot
----
-
-## Prerequisite
-
-To use {% data variables.product.prodname_copilot_short %} in your IDE, you need either limited access through {% data variables.copilot.copilot_free_short %} or a paid {% data variables.product.prodname_copilot_short %} plan for full access. For more information about how to get access and choose the right plan, see [AUTOTITLE](/copilot/get-started/about-github-copilot#get-access).
-
-{% azure_data_studio %}
-
-## About the {% data variables.product.prodname_copilot %} extension in Azure Data Studio
-
-Installing the {% data variables.product.prodname_copilot %} extension in Azure Data Studio allows you to receive coding suggestions from {% data variables.product.prodname_copilot_short %} as you type.
-
-To see instructions for other popular coding environments, use the tool switcher at the top of the page.
-
-## Installing the {% data variables.product.prodname_copilot %} extension in Azure Data Studio
-
-1. Make sure you have access to {% data variables.product.prodname_copilot %}. For information, see [AUTOTITLE](/copilot/get-started/about-github-copilot#get-access).
-
-1. Make sure you have a compatible version of Azure Data Studio. To use {% data variables.product.prodname_copilot %} in Azure Data Studio, you must have Azure Data Studio version 1.44.0 or later installed. See the [Azure Data Studio download page](https://docs.microsoft.com/sql/azure-data-studio/download-azure-data-studio) in the Azure Data Studio documentation.
-
-1. Install the {% data variables.product.prodname_copilot %} extension in Azure Data Studio. See [Install the {% data variables.product.prodname_copilot %} extension](https://learn.microsoft.com/en-us/azure-data-studio/extensions/github-copilot-extension-overview#install-the-github-copilot-extension) in the Microsoft documentation.
-
-1. If a popup window in Azure Data Studio prompts you to sign in to use {% data variables.product.prodname_copilot %}, click **Sign in to {% data variables.product.prodname_dotcom %}** and follow the instructions on screen.
-
-   * If you have previously authorized Azure Data Studio for your account on {% data variables.product.prodname_dotcom %}, {% data variables.product.prodname_copilot %} will be automatically authorized.
-   * If you don't get the prompt to authorize, you can view notifications by clicking the bell icon in the bottom panel of the Azure Data Studio window.
-
-1. If you are following the authorization steps, in your browser, {% data variables.product.prodname_dotcom %} will request the necessary permissions for {% data variables.product.prodname_copilot %}. To approve these permissions, click **Authorize Azure Data Studio**.
-
-{% endazure_data_studio %}
-
-{% jetbrains %}
-
-## About the {% data variables.product.prodname_copilot %} extension in JetBrains IDEs
-
-Installing the {% data variables.product.prodname_copilot %} extension in JetBrains IDEs allows you to chat with {% data variables.product.prodname_copilot_short %} in your IDE and receive coding suggestions from {% data variables.product.prodname_copilot_short %} as you type.
-
-To see instructions for other popular coding environments, use the tool switcher at the top of the page.
-
-### Version compatibility
-
-For information about version compatibility of the {% data variables.product.prodname_copilot %} extension in JetBrains IDEs, see [{% data variables.product.prodname_copilot %} Versions](https://plugins.jetbrains.com/plugin/17718-github-copilot/versions) in the JetBrains Marketplace.
-
-### About the license for the {% data variables.product.prodname_copilot %} plugin in JetBrains IDEs
-
-{% data variables.product.prodname_dotcom %}, Inc. is the licensor of the JetBrains plugin. The end user license agreement for this plugin is the [{% data variables.product.prodname_dotcom %} Terms for Additional Products and Features](/free-pro-team@latest/site-policy/github-terms/github-terms-for-additional-products-and-features#github-copilot) and use of this plugin is subject to those terms. JetBrains has no responsibility or liability in connection with the plugin or such agreement. By using the plugin, you agree to the foregoing terms.
-
-## Installing the {% data variables.product.prodname_copilot %} plugin in your JetBrains IDE
-
-The following procedure will guide you through installation of the {% data variables.product.prodname_copilot %} plugin in IntelliJ IDEA. Steps to install the plugin in another supported IDE may differ.
-
-1. Make sure you have access to {% data variables.product.prodname_copilot %}. For information, see [AUTOTITLE](/copilot/get-started/about-github-copilot#get-access).
-
-1. Make sure you have a JetBrains IDE that is compatible with {% data variables.product.prodname_copilot %}. {% data variables.product.prodname_copilot %} is compatible with the following IDEs:
-
-   {% data reusables.copilot.jetbrains-compatible-ides %}
-
-1. In your JetBrains IDE, open the **Plugins** settings, search the **Marketplace** for the {% data variables.product.prodname_copilot %} plugin, then click **Install**. For more information, see [{% data variables.product.prodname_copilot %} plugin](https://plugins.jetbrains.com/plugin/17718-github-copilot?ref_product=copilot&ref_type=engagement&ref_style=text) in the JetBrains Marketplace.
-
-1. After {% data variables.product.prodname_copilot %} is installed, click **Restart IDE**.
-
-1. After your JetBrains IDE has restarted, click the **Tools** menu. Click **{% data variables.product.prodname_copilot %}**, then click **Login to {% data variables.product.prodname_dotcom %}**.
-
-   > [!NOTE] {% data reusables.copilot.sign-in-ghecom %} See [AUTOTITLE](/copilot/how-tos/copilot-in-your-ide/set-up-copilot/authenticate-to-ghecom?tool=jetbrains#authenticating-from-jetbrains-ides).
-
-   ![Screenshot of the expanded "Tools" menu and "{% data variables.product.prodname_copilot %}" sub-menu. The "Login to {% data variables.product.prodname_dotcom %}" option is highlighted in blue.](/assets/images/help/copilot/jetbrains-tools-menu.png)
-
-1. In the "Sign in to {% data variables.product.prodname_dotcom %}" dialog box, to copy the device code and open the device activation window, click **Copy and Open**.
-
-   ![Screenshot of the "Sign in to {% data variables.product.prodname_dotcom %}" dialog. A device code is displayed above a button labeled "Copy and Open".](/assets/images/help/copilot/device-code-copy-and-open.png)
-
-1. A device activation window will open in your browser. If prompted to sign in to {% data variables.product.prodname_dotcom %}, sign in with your {% data variables.product.github %} account, or click **Continue with Google** or **Continue with Apple**.
-
-1. Paste the device code, then click **Continue**.
-
-1. {% data variables.product.prodname_dotcom %} will request the necessary permissions for {% data variables.product.prodname_copilot %}. To approve these permissions, click **Authorize {% data variables.product.prodname_copilot %} Plugin**.
-
-1. After the permissions have been approved, your JetBrains IDE will show a confirmation. To begin using {% data variables.product.prodname_copilot %}, click **OK**.
-
-## Other ways to access {% data variables.product.prodname_copilot %} in {% data variables.product.prodname_jetbrains_ides %}
-
-The plugin provides the full {% data variables.product.prodname_copilot_short %} experience. You can also use {% data variables.product.prodname_copilot_short %} in JetBrains Air, or use {% data variables.copilot.copilot_cli_short %} without installing the plugin. For a comparison of what each entry point offers, see [AUTOTITLE](/copilot/concepts/copilot-surfaces/copilot-in-ides).
-
-{% endjetbrains %}
-
-{% vimneovim %}
-
-## About the {% data variables.product.prodname_copilot %} extension in Vim/Neovim
-
-Installing the {% data variables.product.prodname_copilot %} extension in Vim/Neovim allows you to receive coding suggestions from {% data variables.product.prodname_copilot_short %} as you type.
-
-To see instructions for other popular coding environments, use the tool switcher at the top of the page.
-
-## Installing the {% data variables.product.prodname_copilot %} extension in Vim/Neovim
-
-{% data variables.product.prodname_dotcom %} recommends that you install the {% data variables.product.prodname_copilot %} plugin with Vim/Neovim's built-in plugin manager. Alternatively, you can use a plugin manager of your choice to install `github/copilot.vim`. For more information, see the [copilot.vim repository](https://github.com/github/copilot.vim).
-
-1. Make sure you have access to {% data variables.product.prodname_copilot %}. For information, see [AUTOTITLE](/copilot/get-started/about-github-copilot#get-access).
-
-1. Make sure you have a compatible version of Vim/Neovim installed. To use {% data variables.product.prodname_copilot %} in Vim/Neovim you must have Vim version 9.0.0185 / Neovim version 0.6 or above and Node.js version 18 or above. See the [Vim](https://vimhelp.org/) / [Neovim documentation](https://neovim.io/doc/) and the [Node.js website](https://nodejs.org/en/).
-
-1. Install {% data variables.product.prodname_copilot %} using the built-in plugin manager:
-
-   * For **Neovim on macOS or Linux**, run the following command in the terminal.
-
-     ```shell copy
-     git clone https://github.com/github/copilot.vim \
-     ~/.config/nvim/pack/github/start/copilot.vim
-     ```
-
-   * For **Neovim on Windows**, run the following command in Git Bash:
-
-     ```shell copy
-     git clone https://github.com/github/copilot.vim.git ^
-     %USERPROFILE%/AppData/Local/nvim/pack/github/start/copilot.vim
-     ```
-
-   * For **Vim on macOS or Linux**, run the following command in the terminal.
-
-     ```shell copy
-     git clone https://github.com/github/copilot.vim \
-     ~/.vim/pack/github/start/copilot.vim
-     ```
-
-   * For **Vim on Windows**, run the following command in Git Bash:
-
-     ```shell copy
-     git clone https://github.com/github/copilot.vim.git ^
-     %USERPROFILE%/vimfiles/pack/github/start/copilot.vim
-     ```
-
-{% data reusables.copilot.config-enable-copilot-in-vimneovim %}
-
-{% endvimneovim %}
-
-{% visualstudio %}
-
-## About the {% data variables.product.prodname_copilot %} extension in {% data variables.product.prodname_vs %}
-
-Installing the {% data variables.product.prodname_copilot %} extension in {% data variables.product.prodname_vs %} allows you to receive coding suggestions from {% data variables.product.prodname_copilot_short %} as you type.
-
-To see instructions for other popular coding environments, use the tool switcher at the top of the page.
-
-### Version compatibility
-
-Starting from {% data variables.product.prodname_vs %} 2022 Version 17.10, the unified {% data variables.product.prodname_copilot_short %} and {% data variables.copilot.copilot_chat %} extension is included by default as a built-in component. For more information, see [Install {% data variables.product.prodname_copilot %} in {% data variables.product.prodname_vs %}](https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-install-and-states?ref_product=copilot&ref_type=engagement&ref_style=text) in the Microsoft documentation.
-
-The following instructions are for versions 2022 17.8 and 2022 17.9 of {% data variables.product.prodname_vs %} for Windows.
-
-## Installing the {% data variables.product.prodname_copilot %} extension in {% data variables.product.prodname_vs %}
-
-1. Make sure you have access to {% data variables.product.prodname_copilot %}. For information, see [AUTOTITLE](/copilot/get-started/about-github-copilot#get-access).
-
-1. Make sure you have a compatible version of {% data variables.product.prodname_vs %} installed. {% data reusables.copilot.visual-studio-version %}
-
-1. Install the {% data variables.product.prodname_copilot %} extension in {% data variables.product.prodname_vs %}. See [Install {% data variables.product.prodname_copilot %} in {% data variables.product.prodname_vs %}](https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-install-and-states?ref_product=copilot&ref_type=engagement&ref_style=text) in the Microsoft documentation.
-
-1. After installing the {% data variables.product.prodname_copilot %} extension, to enable {% data variables.product.prodname_copilot %}, ensure you have added your {% data variables.product.prodname_dotcom %} account to {% data variables.product.prodname_vs %}. For more information, see [Add your {% data variables.product.prodname_dotcom %} accounts to your {% data variables.product.prodname_vs %} keychain](https://learn.microsoft.com/en-us/visualstudio/ide/work-with-github-accounts?ref_product=copilot&ref_type=engagement&ref_style=text) in the Microsoft documentation.
-
-   > [!NOTE] {% data reusables.copilot.sign-in-ghecom %} See [AUTOTITLE](/copilot/how-tos/copilot-in-your-ide/set-up-copilot/authenticate-to-ghecom?tool=visualstudio#authenticating-from-visual-studio).
-
-{% endvisualstudio %}
-
-{% vscode %}
-
-## About {% data variables.product.prodname_copilot %} in {% data variables.product.prodname_vscode %}
-
-{% data variables.product.prodname_copilot %} in {% data variables.product.prodname_vscode %} allows you to receive coding suggestions from {% data variables.product.prodname_copilot_short %} as you type. You also automatically get access to {% data variables.copilot.copilot_chat %}, which allows you to chat with {% data variables.product.prodname_copilot_short %}.
-
-To see instructions for other popular coding environments, use the tool switcher at the top of the page.
-
-## Setting up {% data variables.product.prodname_copilot %} in {% data variables.product.prodname_vscode %}
-
-When you set up {% data variables.product.prodname_copilot %} in {% data variables.product.prodname_vscode %} for the first time, the required extensions are installed automatically. You don't need to download or install them manually.
-
-For detailed instructions, see [Set up {% data variables.product.prodname_copilot %} in {% data variables.product.prodname_vscode %}](https://code.visualstudio.com/docs/copilot/setup?ref_product=copilot&ref_type=engagement&ref_style=text#_set-up-copilot-in-vs-code) in the {% data variables.product.prodname_vscode %} documentation.
-
-> [!NOTE] {% data reusables.copilot.sign-in-ghecom %} See [AUTOTITLE](/copilot/how-tos/copilot-in-your-ide/set-up-copilot/authenticate-to-ghecom?tool=vscode#authenticating-from-vs-code).
-
-{% endvscode %}
-
-{% xcode %}
-
-## About the {% data variables.product.prodname_copilot %} extension for Xcode
-
-Installing the {% data variables.product.prodname_copilot %} extension for Xcode allows you to receive coding suggestions from {% data variables.product.prodname_copilot_short %} as you type.
-
-To see instructions for other popular coding environments, use the tool switcher at the top of the page.
-
-### Version compatibility
-
-To use {% data variables.product.prodname_copilot %} for Xcode you must have Xcode version 8.0 or above and macOS Monterey (12.0) or above installed. See [Xcode](https://developer.apple.com/xcode/) on the Apple Developer site.
-
-## Installing the {% data variables.product.prodname_copilot %} extension for Xcode
-
-1. Make sure you have access to {% data variables.product.prodname_copilot %}. For information, see [AUTOTITLE](/copilot/get-started/about-github-copilot#get-access).
-1. Make sure you have a compatible version of Xcode installed. To use {% data variables.product.prodname_copilot %} for Xcode you must have Xcode version 8.0 or above and macOS Monterey (12.0) or above. See [Xcode](https://developer.apple.com/xcode/) on the Apple Developer site.
-1. Download the latest version of the {% data variables.product.prodname_copilot %} for Xcode extension from the [`github/CopilotForXcode` repository](https://github.com/github/CopilotForXcode/releases/latest/download/GitHubCopilotForXcode.dmg?ref_product=copilot&ref_type=engagement&ref_style=text) and install it. A background item will be added for the application to be able to start itself when Xcode starts.
-1. Open the **{% data variables.product.prodname_copilot %} for Xcode** application from the Applications folder and step through the on-screen instructions for setting up the extension.
-
-## Granting required permissions
-
-Two permissions are required to be able to use the extension: "Accessibility" and "Xcode Source Editor Extension". You will be prompted to enable the "Accessibility" permission when you first start the extension.
-
-The "Xcode Source Editor Extension" permission needs to be enabled manually.
-
-1. Open the {% data variables.product.prodname_copilot %} for Xcode application.
-1. Click **Extension Permission**.
-1. Enable {% data variables.product.prodname_copilot %} and click **Done**.
-
-After granting the required permissions, restart Xcode. You will see a new item in the "Editor" menu called "{% data variables.product.prodname_copilot %}".
-
-## Signing in to {% data variables.product.prodname_copilot %}
-
-Before you can use the {% data variables.product.prodname_copilot %} extension for Xcode, you need to authorize the extension to access your {% data variables.product.github %} account.
-
-> [!NOTE] {% data reusables.copilot.sign-in-ghecom %} See [AUTOTITLE](/copilot/how-tos/copilot-in-your-ide/set-up-copilot/authenticate-to-ghecom?tool=xcode#authenticating-from-xcode).
-
-1. Open the {% data variables.product.prodname_copilot %} for Xcode application.
-1. Click **Login to {% data variables.product.github %}** and follow the prompts to authorize the extension.
-
-{% endxcode %}
-
-{% eclipse %}
-
-## About {% data variables.product.prodname_copilot %} in Eclipse
-
-Installing {% data variables.product.prodname_copilot %} in Eclipse allows you to receive coding suggestions from {% data variables.product.prodname_copilot_short %} as you type. You also automatically get access to {% data variables.copilot.copilot_chat %}, which allows you to chat with {% data variables.product.prodname_copilot_short %}.
-
-To see instructions for other popular coding environments, use the tool switcher at the top of the page.
-
-### Version compatibility
-
-To use the {% data variables.product.prodname_copilot %} extension, you must have Eclipse version 2024-03 or above. See the [Eclipse download page](https://www.eclipse.org/downloads/packages/).
-
-## Installing {% data variables.product.prodname_copilot %} in Eclipse
-
-1. Download and install the latest version of {% data variables.product.prodname_copilot %} from the [Eclipse Marketplace](https://aka.ms/copiloteclipse?ref_product=copilot&ref_type=engagement&ref_style=text) or directly via the [Eclipse Update Site](https://azuredownloads-g3ahgwb5b8bkbxhd.b01.azurefd.net/github-copilot/?ref_product=copilot&ref_type=engagement&ref_style=text). For more information, see [Installing New Software](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-124.htm) in the Eclipse documentation.
-
-1. After the extension is installed, restart Eclipse to apply the changes.
-
-1. In the bottom right corner of the Eclipse workbench, click **{% octicon "copilot" aria-hidden="true" aria-label="copilot" %} {% data variables.product.prodname_copilot_short %}**, then click **Sign In to {% data variables.product.prodname_dotcom %}**.
-
-1. In the "Sign In to {% data variables.product.prodname_dotcom %}" dialog box, to copy the device code and open the device activation window, click **Copy Code and Open**.
-
-1. A device activation window will open in your browser. Paste the device code, then click **Continue**.
-
-1. {% data variables.product.prodname_dotcom %} will request the necessary permissions for {% data variables.product.prodname_copilot %}. To approve these permissions, click **Authorize {% data variables.product.prodname_copilot %} Plugin**.
-
-1. After the permissions have been approved, Eclipse will show a confirmation. To begin using {% data variables.product.prodname_copilot %}, click **OK**.
-
-{% endeclipse %}
-
-## Next steps
-
-* **Get started with {% data variables.product.prodname_copilot_short %}** - Learn how to use {% data variables.product.prodname_copilot_short %} in your preferred coding environment. See [AUTOTITLE](/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/get-ide-code-suggestions).
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MGOO VERSION 6</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:24px 18px 45px;background:#171116;color:#f6e8ef;font-family:Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font:35px Georgia;color:#d9a8bd;letter-spacing:4px}
+.sub{color:#b79eab;font-size:11px;letter-spacing:1px}
+h2{font:27px Georgia;margin-top:32px}
+h3{color:#d9a8bd}
+p{line-height:1.5}
+.card{background:#30212d;padding:17px;border-radius:16px;border:1px solid #493342;margin-top:15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.menu-card{background:#30212d;padding:18px 12px;border-radius:16px;border:1px solid #493342;min-height:100px;cursor:pointer}
+.menu-card:active{background:#493342}
+.icon{font-size:25px;color:#d9a8bd}
+.menu-card p{font-size:13px}
+button{background:#a65f76;color:white;border:0;border-radius:10px;padding:11px 14px;cursor:pointer;font-size:13px}
+input,select,textarea{width:100%;padding:12px;margin:9px 0;border-radius:10px;border:1px solid #76505e;background:#170f14;color:white;font-size:14px}
+textarea{min-height:100px}
+.page{display:none}
+.page.active{display:block}
+.back{background:#493342;margin-top:20px}
+.task,.habit{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #493342}
+.task span,.habit span{flex:1}
+.task input,.habit input{width:20px;margin:0;accent-color:#d9a8bd}
+.done{text-decoration:line-through;color:#9b8991}
+.delete{background:#493342;padding:8px 12px}
+.stat{font:24px Georgia;color:#d9a8bd}
+.entry{padding:12px 0;border-bottom:1px solid #493342}
+.entry small{color:#b79eab}
+footer{text-align:center;margin-top:40px;color:#b79eab;font-size:11px}
+.calendar-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:15px 0}
+.calendar-head button{padding:9px 13px}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+.weekday{color:#b79eab;font-size:11px;padding:8px 0}
+.day{min-height:40px;display:flex;align-items:center;justify-content:center;border-radius:9px;background:#382634;font-size:13px;cursor:pointer;position:relative}
+.day.selected{background:#a65f76;color:white}
+.day.today{border:1px solid #d9a8bd}
+.day.empty{background:transparent}
+.day.has-task:after{content:"•";color:#e7a8c1;position:absolute;margin-top:26px}
+.selected-date{color:#d9a8bd;font-family:Georgia,serif}
+.week-row{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;margin-top:15px}
+.week-cell{font-size:10px;color:#b79eab}
+.week-cell input{width:19px;height:19px;padding:0;accent-color:#d9a8bd;display:block;margin:8px auto}
+.progress{background:#493342;height:9px;border-radius:10px;overflow:hidden;margin:12px 0}
+.progress-fill{background:#d9a8bd;height:100%;border-radius:10px}
+.finance-bar{height:12px;background:#493342;border-radius:10px;overflow:hidden;margin:7px 0 15px}
+.finance-fill{height:100%;border-radius:10px;background:#d9a8bd}
+.finance-fill.expense{background:#a65f76}
+.summary-number{font:22px Georgia;color:#d9a8bd}
+.profile-photo{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid #d9a8bd;margin:10px auto;display:block}
+body[data-theme="pink"]{background:#24151e;color:#ffeaf2}
+body[data-theme="pink"] .card,body[data-theme="pink"] .menu-card{background:#49303e;border-color:#82576d}
+body[data-theme="wine"]{background:#160b11;color:#f8e8ed}
+body[data-theme="wine"] .card,body[data-theme="wine"] .menu-card{background:#351a27;border-color:#754052}
+body[data-theme="light"]{background:#f4eaf0;color:#30212d}
+body[data-theme="light"] .card,body[data-theme="light"] .menu-card{background:#fff7fa;border-color:#d9a8bd}
+body[data-theme="light"] input,body[data-theme="light"] select,body[data-theme="light"] textarea{background:#fff;color:#30212d;border-color:#d9a8bd}
+body[data-theme="light"] .sub,body[data-theme="light"] footer{color:#806575}
+body[data-theme="light"] .day{background:#ead8e1;color:#30212d}
+body[data-theme="light"] .day.empty{background:transparent}
+body[data-theme="light"] .weekday{color:#806575}
+body[data-theme="light"] .back,body[data-theme="light"] .delete{background:#d9c0ce;color:#30212d}
+</style>
+</head>
+<body>
+
+<header>
+ <div><div class="logo">MGOO.</div><div class="sub">YOUR PRIVATE SPACE</div></div>
+ <div class="icon">☾</div>
+</header>
+
+<section id="dashboard" class="page active">
+<h2>Welcome back ♡</h2><p class="sub">Make today yours.</p>
+<div class="card">
+<p class="sub">YOUR PERSONAL SPACE</p><h3>This is your universe. ♡</h3>
+<p id="today"></p><p>Tasks completed</p>
+<span class="stat" id="completedCount">0</span>
+</div>
+<div class="grid">
+ <div class="menu-card" onclick="openPage('planner')"><div class="icon">✧</div><p>Daily Planner</p></div>
+ <div class="menu-card" onclick="openPage('calendar')"><div class="icon">▦</div><p>Calendar PRO</p></div>
+ <div class="menu-card" onclick="openPage('habits')"><div class="icon">♡</div><p>Habit Tracker PRO</p></div>
+ <div class="menu-card" onclick="openPage('mood')"><div class="icon">☾</div><p>Mood Tracker</p></div>
+ <div class="menu-card" onclick="openPage('diary')"><div class="icon">✎</div><p>Personal Diary</p></div>
+ <div class="menu-card" onclick="openPage('goals')"><div class="icon">✧</div><p>Goal Tracker</p></div>
+ <div class="menu-card" onclick="openPage('finance')"><div class="icon">₮</div><p>Finance PRO</p></div>
+ <div class="menu-card" onclick="openPage('profile')"><div class="icon">♡</div><p>My Profile</p></div>
+ <div class="menu-card" onclick="openPage('themes')"><div class="icon">✿</div><p>Theme Settings</p></div>
+ <div class="menu-card" onclick="openPage('reminders')"><div class="icon">♧</div><p>Reminders</p></div>
+ <div class="menu-card" onclick="openPage('backup')"><div class="icon">✧</div><p>Data Backup</p></div>
+</div>
+</section>
+
+<section id="planner" class="page">
+<h2>Daily Planner ✧</h2><p class="sub">Өдрийн хийх зүйлс</p>
+<div class="card"><p class="selected-date" id="plannerDate"></p>
+<input id="taskInput" placeholder="Хийх зүйлээ бич...">
+<button onclick="addTask()">+ Add task</button><div id="taskList"></div></div>
+<button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<section id="calendar" class="page">
+<h2>Calendar ▦</h2><p class="sub">Plan your days.</p>
+<div class="card">
+<div class="calendar-head"><button onclick="changeMonth(-1)">←</button><h3 id="monthTitle"></h3><button onclick="changeMonth(1)">→</button></div>
+<div class="calendar-grid" id="calendarGrid"></div><p class="sub">● Төлөвлөгөөтэй өдөр</p>
+</div>
+<div class="card"><h3 id="selectedDateTitle"></h3><p class="sub">Энэ өдрийн төлөвлөгөө</p>
+<input id="calendarTaskInput" placeholder="Ажил нэмэх..."><button onclick="addCalendarTask()">+ Add task</button><div id="calendarTaskList"></div></div>
+<button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<section id="habits" class="page">
+<h2>Habit Tracker ♡</h2><p class="sub">Small habits. Big changes.</p>
+<div class="card"><input id="habitInput" placeholder="Шинэ дадал нэмэх..."><button onclick="addHabit()">+ Add habit</button><div id="habitList"></div></div>
+<div class="card"><h3>Weekly Progress</h3><p class="sub" id="weekLabel"></p><div class="week-row" id="weekGrid"></div><p>Weekly completion</p><div class="progress"><div class="progress-fill" id="habitProgress"></div></div><h3 id="habitPercent">0%</h3><p class="sub" id="habitStreak">Consistency is built one day at a time ♡</p></div>
+<button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<section id="mood" class="page">
+<h2>Mood Tracker ☾</h2><div class="card">
+<select id="moodSelect"><option>😊 Happy</option><option>🥰 Loved</option><option>😌 Calm</option><option>😐 Normal</option><option>😔 Sad</option><option>😣 Stressed</option></select>
+<textarea id="moodNote" placeholder="Юу мэдэрч байгаагаа бич..."></textarea>
+<button onclick="saveMood()">Save mood</button><div id="moodHistory"></div>
+</div><button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<section id="diary" class="page">
+<h2>Personal Diary ✎</h2><div class="card"><textarea id="diaryInput" placeholder="Өнөөдрийн тухай бичээрэй..."></textarea><button onclick="saveDiary()">Save entry</button><div id="diaryList"></div></div>
+<button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<section id="goals" class="page">
+<h2>Goal Tracker ✧</h2><div class="card"><input id="goalInput" placeholder="Зорилгоо бич..."><button onclick="addGoal()">+ Add goal</button><div id="goalList"></div></div>
+<button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<section id="finance" class="page">
+<h2>Finance PRO ₮</h2><p class="sub">Your money, your control.</p>
+<div class="card"><h3>Monthly Overview</h3><input type="month" id="financeMonth">
+<p class="sub">Income</p><div class="summary-number" id="incomeTotal">0 ₮</div>
+<p class="sub">Expense</p><div class="summary-number" id="expenseTotal">0 ₮</div>
+<p class="sub">Balance</p><div class="summary-number" id="balanceTotal">0 ₮</div></div>
+<div class="card"><h3>Monthly Budget</h3><p class="sub">Зарлагын сарын төсөв</p>
+<input id="budgetInput" type="number" min="0" placeholder="Төсвийн хэмжээ ₮">
+<button onclick="saveBudget()">Save budget</button><p id="budgetMessage" class="sub"></p>
+<div class="progress"><div class="progress-fill" id="budgetProgress"></div></div><p id="budgetUsage"></p></div>
+<div class="card"><h3>Income vs Expense</h3><p class="sub">Monthly comparison</p>
+<p>Income</p><div class="finance-bar"><div class="finance-fill" id="incomeBar"></div></div>
+<p>Expense</p><div class="finance-bar"><div class="finance-fill expense" id="expenseBar"></div></div></div>
+<div class="card"><h3>Add transaction</h3>
+<select id="financeType"><option value="income">Орлого (+)</option><option value="expense">Зарлага (-)</option></select>
+<input id="financeAmount" type="number" min="1" placeholder="Мөнгөн дүн ₮">
+<input id="financeNote" placeholder="Тайлбар"><button onclick="addFinance()">+ Add transaction</button><div id="financeList"></div></div>
+<button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<!-- PROFILE -->
+<section id="profile" class="page">
+<h2>My Profile ♡</h2><div class="card" style="text-align:center">
+<img id="profilePreview" class="profile-photo" style="display:none" alt="Profile photo">
+<p class="sub">YOUR PROFILE PHOTO</p>
+<input type="file" id="profilePhoto" accept="image/*">
+<input id="profileName" placeholder="Your name">
+<input id="profileBirthday" type="date">
+<textarea id="profileBio" placeholder="Write something about yourself..."></textarea>
+<button onclick="saveProfile()">Save Profile ♡</button>
+<h3 id="profileGreeting"></h3>
+</div><button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<!-- THEMES -->
+<section id="themes" class="page">
+<h2>Theme Settings ✿</h2><p class="sub">Choose your universe.</p>
+<div class="card">
+<button style="background:#171116;width:100%;margin:6px 0" onclick="setTheme('dark')">Dark Burgundy</button>
+<button style="background:#75475f;width:100%;margin:6px 0" onclick="setTheme('pink')">Soft Pink</button>
+<button style="background:#351a27;width:100%;margin:6px 0" onclick="setTheme('wine')">Deep Wine</button>
+<button style="background:#f2e8ed;color:#30212d;width:100%;margin:6px 0" onclick="setTheme('light')">Soft Light</button>
+<p id="themeMessage" class="sub">Your theme will be saved automatically.</p>
+</div><button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<!-- REMINDERS -->
+<section id="reminders" class="page">
+<h2>Reminders ♧</h2><p class="sub">Remember what matters.</p>
+<div class="card">
+<input id="reminderTitle" placeholder="Reminder title">
+<input id="reminderDate" type="date">
+<input id="reminderTime" type="time">
+<button onclick="addReminder()">+ Add reminder</button>
+<div id="reminderList"></div>
+</div><button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<!-- BACKUP -->
+<section id="backup" class="page">
+<h2>Data Backup ✧</h2><p class="sub">Keep your memories safe.</p>
+<div class="card"><h3>Export Data</h3><p class="sub">Download your MGOO information as a JSON file.</p><button onclick="exportData()">↓ Download Backup</button></div>
+<div class="card"><h3>Import Data</h3><p class="sub">Restore your previously exported backup.</p>
+<input type="file" id="backupFile" accept=".json,application/json">
+<button onclick="importData()">↑ Restore Backup</button></div>
+<div class="card"><h3>Important ♡</h3><p class="sub">Backup files may contain private diary entries and financial records. Keep them safe.</p></div>
+<button class="back" onclick="openPage('dashboard')">← Dashboard</button>
+</section>
+
+<footer>YOUR LIFE. YOUR RULES. ♡<br><br>MGOO VERSION 6</footer>
+
+<script>
+function load(key,fallback){
+ try{const v=localStorage.getItem(key);return v?JSON.parse(v):fallback}
+ catch(e){return fallback}
+}
+function save(key,data){localStorage.setItem(key,JSON.stringify(data))}
+function dateKey(date){
+ const y=date.getFullYear(),m=String(date.getMonth()+1).padStart(2,'0'),d=String(date.getDate()).padStart(2,'0');
+ return `${y}-${m}-${d}`;
+}
+function parseDate(key){const [y,m,d]=key.split('-').map(Number);return new Date(y,m-1,d)}
+function money(n){return Number(n).toLocaleString('mn-MN')}
+function escapeText(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+let tasks=load('mgooTasks',[]),habits=load('mgooHabits',[]),habitChecks=load('mgooHabitChecks',{}),moods=load('mgooMoods',[]),diaries=load('mgooDiaries',[]),goals=load('mgooGoals',[]),finances=load('mgooFinances',[]),budgets=load('mgooBudgets',{});
+const todayKey=dateKey(new Date());
+tasks.forEach(t=>{if(!t.date)t.date=todayKey});
+save('mgooTasks',tasks);
+
+function openPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ if(id==='planner')showTasks();
+ if(id==='calendar')renderCalendar();
+ if(id==='habits')showHabits();
+ if(id==='mood')showMoods();
+ if(id==='diary')showDiaries();
+ if(id==='goals')showGoals();
+ if(id==='finance')showFinance();
+ if(id==='profile')showProfile();
+ if(id==='reminders')showReminders();
+ window.scrollTo(0,0);
+}
+document.getElementById('today').textContent=new Date().toLocaleDateString('mn-MN',{year:'numeric',month:'long',day:'numeric'});
+
+// PLANNER
+let selectedDate=todayKey;
+function addTask(){
+ const input=document.getElementById('taskInput'),value=input.value.trim();
+ if(!value)return;
+ tasks.push({text:value,done:false,date:selectedDate});save('mgooTasks',tasks);input.value='';showTasks();
+}
+function showTasks(){
+ document.getElementById('plannerDate').textContent=parseDate(selectedDate).toLocaleDateString('mn-MN',{year:'numeric',month:'long',day:'numeric'});
+ const list=document.getElementById('taskList');list.innerHTML='';
+ tasks.forEach((task,index)=>{
+  if(task.date!==selectedDate)return;
+  const div=document.createElement('div');div.className='task';
+  const check=document.createElement('input');check.type='checkbox';check.checked=!!task.done;
+  check.onchange=()=>{tasks[index].done=check.checked;save('mgooTasks',tasks);showTasks()};
+  const span=document.createElement('span');span.textContent=task.text;if(task.done)span.className='done';
+  const del=document.createElement('button');del.textContent='×';del.className='delete';
+  del.onclick=()=>{tasks.splice(index,1);save('mgooTasks',tasks);showTasks()};
+  div.append(check,span,del);list.appendChild(div);
+ });
+ document.getElementById('completedCount').textContent=tasks.filter(t=>t.done).length+'/'+tasks.length;
+}
+
+// CALENDAR
+let calendarDate=new Date();calendarDate.setDate(1);
+function changeMonth(amount){calendarDate.setMonth(calendarDate.getMonth()+amount);renderCalendar()}
+function renderCalendar(){
+ const year=calendarDate.getFullYear(),month=calendarDate.getMonth();
+ document.getElementById('monthTitle').textContent=calendarDate.toLocaleDateString('en-US',{month:'long',year:'numeric'});
+ const grid=document.getElementById('calendarGrid');grid.innerHTML='';
+ ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].forEach(day=>{const el=document.createElement('div');el.className='weekday';el.textContent=day;grid.appendChild(el)});
+ const firstDay=(new Date(year,month,1).getDay()+6)%7,total=new Date(year,month+1,0).getDate();
+ for(let i=0;i<firstDay;i++){const empty=document.createElement('div');empty.className='day empty';grid.appendChild(empty)}
+ for(let day=1;day<=total;day++){
+  const key=dateKey(new Date(year,month,day)),el=document.createElement('div');el.className='day';el.textContent=day;
+  if(key===selectedDate)el.classList.add('selected');if(key===todayKey)el.classList.add('today');if(tasks.some(t=>t.date===key))el.classList.add('has-task');
+  el.onclick=()=>{selectedDate=key;renderCalendar();showCalendarTasks()};grid.appendChild(el);
+ }
+ document.getElementById('selectedDateTitle').textContent=parseDate(selectedDate).toLocaleDateString('mn-MN',{year:'numeric',month:'long',day:'numeric'});
+ showCalendarTasks();
+}
+function addCalendarTask(){
+ const input=document.getElementById('calendarTaskInput'),value=input.value.trim();if(!value)return;
+ tasks.push({text:value,done:false,date:selectedDate});save('mgooTasks',tasks);input.value='';renderCalendar();
+}
+function showCalendarTasks(){
+ const list=document.getElementById('calendarTaskList');list.innerHTML='';
+ tasks.forEach((task,index)=>{
+  if(task.date!==selectedDate)return;
+  const div=document.createElement('div');div.className='task';
+  const check=document.createElement('input');check.type='checkbox';check.checked=!!task.done;
+  check.onchange=()=>{tasks[index].done=check.checked;save('mgooTasks',tasks);renderCalendar()};
+  const span=document.createElement('span');span.textContent=task.text;if(task.done)span.className='done';
+  const del=document.createElement('button');del.textContent='×';del.className='delete';
+  del.onclick=()=>{tasks.splice(index,1);save('mgooTasks',tasks);renderCalendar()};
+  div.append(check,span,del);list.appendChild(div);
+ });
+}
+
+// HABITS
+function addHabit(){
+ const input=document.getElementById('habitInput'),value=input.value.trim();if(!value)return;
+ habits.push(value);save('mgooHabits',habits);input.value='';showHabits();
+}
+function getWeek(){
+ const now=new Date(),day=(now.getDay()+6)%7,monday=new Date(now);
+ monday.setDate(now.getDate()-day);monday.setHours(0,0,0,0);
+ return Array.from({length:7},(_,i)=>{const d=new Date(monday);d.setDate(monday.getDate()+i);return d});
+}
+function showHabits(){
+ const list=document.getElementById('habitList');list.innerHTML='';
+ const week=getWeek(),days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+ habits.forEach((habit,index)=>{
+  const row=document.createElement('div');row.className='card';
+  const title=document.createElement('strong');title.textContent=habit;row.appendChild(title);
+  const weekRow=document.createElement('div');weekRow.className='week-row';
+  week.forEach((date,i)=>{
+   const cell=document.createElement('div');cell.className='week-cell';
+   const label=document.createElement('span');label.textContent=days[i];
+   const check=document.createElement('input');check.type='checkbox';const key=dateKey(date);
+   check.checked=!!(habitChecks[key]&&habitChecks[key][index]);
+   check.onchange=()=>{if(!habitChecks[key])habitChecks[key]={};habitChecks[key][index]=check.checked;save('mgooHabitChecks',habitChecks);showHabits()};
+   cell.append(label,check);weekRow.appendChild(cell);
+  });
+  const del=document.createElement('button');del.textContent='Delete habit';del.className='delete';del.style.marginTop='10px';
+  del.onclick=()=>{habits.splice(index,1);save('mgooHabits',habits);showHabits()};
+  row.append(weekRow,del);list.appendChild(row);
+ });
+ document.getElementById('weekLabel').textContent='Monday – Sunday';
+ let completed=0;const total=habits.length*7;
+ week.forEach(date=>{const key=dateKey(date);habits.forEach((h,index)=>{if(habitChecks[key]&&habitChecks[key][index])completed++})});
+ const percent=total?Math.round(completed/total*100):0;
+ document.getElementById('habitProgress').style.width=percent+'%';
+ document.getElementById('habitPercent').textContent=percent+'%';
+ document.getElementById('habitStreak').textContent=completed+' / '+total+' weekly check-ins completed ♡';
+}
+
+// MOOD
+function saveMood(){
+ const mood=document.getElementById('moodSelect').value,note=document.getElementById('moodNote').value;
+ moods.unshift({mood,note,date:new Date().toLocaleDateString('mn-MN')});save('mgooMoods',moods);
+ document.getElementById('moodNote').value='';showMoods();
+}
+function showMoods(){
+ const list=document.getElementById('moodHistory');list.innerHTML='<h3>My mood history</h3>';
+ moods.forEach((item,index)=>{
+  const div=document.createElement('div');div.className='entry';
+  const title=document.createElement('strong');title.textContent=item.mood+' — '+item.date;
+  const note=document.createElement('p');note.textContent=item.note||'';
+  const del=document.createElement('button');del.textContent='Delete';del.className='delete';
+  del.onclick=()=>{moods.splice(index,1);save('mgooMoods',moods);showMoods()};
+  div.append(title,note,del);list.appendChild(div);
+ });
+}
+
+// DIARY
+function saveDiary(){
+ const input=document.getElementById('diaryInput'),value=input.value.trim();if(!value)return;
+ diaries.unshift({text:value,date:new Date().toLocaleDateString('mn-MN')});save('mgooDiaries',diaries);input.value='';showDiaries();
+}
+function showDiaries(){
+ const list=document.getElementById('diaryList');list.innerHTML='<h3>My entries</h3>';
+ diaries.forEach((item,index)=>{
+  const div=document.createElement('div');div.className='entry';
+  const date=document.createElement('small');date.textContent=item.date;
+  const text=document.createElement('p');text.textContent=item.text;
+  const del=document.createElement('button');del.textContent='Delete';del.className='delete';
+  del.onclick=()=>{diaries.splice(index,1);save('mgooDiaries',diaries);showDiaries()};
+  div.append(date,text,del);list.appendChild(div);
+ });
+}
+
+// GOALS
+function addGoal(){
+ const input=document.getElementById('goalInput'),value=input.value.trim();if(!value)return;
+ goals.push({text:value,done:false});save('mgooGoals',goals);input.value='';showGoals();
+}
+function showGoals(){
+ const list=document.getElementById('goalList');list.innerHTML='';
+ goals.forEach((goal,index)=>{
+  const div=document.createElement('div');div.className='task';
+  const check=document.createElement('input');check.type='checkbox';check.checked=!!goal.done;
+  check.onchange=()=>{goals[index].done=check.checked;save('mgooGoals',goals);showGoals()};
+  const span=document.createElement('span');span.textContent=goal.text;if(goal.done)span.className='done';
+  const del=document.createElement('button');del.textContent='×';del.className='delete';
+  del.onclick=()=>{goals.splice(index,1);save('mgooGoals',goals);showGoals()};
+  div.append(check,span,del);list.appendChild(div);
+ });
+}
+
+// FINANCE
+function getFinanceMonth(){return document.getElementById('financeMonth').value||dateKey(new Date()).slice(0,7)}
+document.getElementById('financeMonth').value=dateKey(new Date()).slice(0,7);
+document.getElementById('financeMonth').onchange=showFinance;
+function addFinance(){
+ const type=document.getElementById('financeType').value,amount=Number(document.getElementById('financeAmount').value),note=document.getElementById('financeNote').value.trim();
+ if(!Number.isFinite(amount)||amount<=0)return;
+ finances.unshift({type,amount,note,date:dateKey(new Date())});save('mgooFinances',finances);
+ document.getElementById('financeAmount').value='';document.getElementById('financeNote').value='';showFinance();
+}
+function saveBudget(){
+ const amount=Number(document.getElementById('budgetInput').value);if(!Number.isFinite(amount)||amount<0)return;
+ budgets[getFinanceMonth()]=amount;save('mgooBudgets',budgets);showFinance();document.getElementById('budgetMessage').textContent='Budget saved ♡';
+}
+function showFinance(){
+ const month=getFinanceMonth(),list=document.getElementById('financeList');list.innerHTML='<h3>Transactions</h3>';
+ let income=0,expense=0;
+ finances.forEach((item,index)=>{
+  if(!item.date||item.date.slice(0,7)!==month)return;
+  if(item.type==='income')income+=item.amount;else expense+=item.amount;
+  const div=document.createElement('div');div.className='entry';
+  const title=document.createElement('strong');title.textContent=(item.type==='income'?'+':'-')+money(item.amount)+' ₮';
+  const note=document.createElement('p');note.textContent=item.note||'No description';
+  const date=document.createElement('small');date.textContent=item.date;
+  const del=document.createElement('button');del.textContent='Delete';del.className='delete';
+  del.onclick=()=>{finances.splice(index,1);save('mgooFinances',finances);showFinance()};
+  div.append(title,note,date,del);list.appendChild(div);
+ });
+ document.getElementById('incomeTotal').textContent=money(income)+' ₮';
+ document.getElementById('expenseTotal').textContent=money(expense)+' ₮';
+ document.getElementById('balanceTotal').textContent=money(income-expense)+' ₮';
+ const max=Math.max(income,expense,1);
+ document.getElementById('incomeBar').style.width=(income/max*100)+'%';
+ document.getElementById('expenseBar').style.width=(expense/max*100)+'%';
+ const budget=Number(budgets[month]||0);document.getElementById('budgetInput').value=budget||'';
+ const used=budget?Math.min(expense/budget*100,100):0;
+ document.getElementById('budgetProgress').style.width=used+'%';
+ document.getElementById('budgetUsage').textContent=budget?money(expense)+' / '+money(budget)+' ₮ ('+Math.round(expense/budget*100)+'%)':'Set your monthly budget ♡';
+}
+
+// PROFILE
+let profile=load('mgooProfile',{name:'',birthday:'',bio:'',photo:''});
+function showProfile(){
+ document.getElementById('profileName').value=profile.name||'';
+ document.getElementById('profileBirthday').value=profile.birthday||'';
+ document.getElementById('profileBio').value=profile.bio||'';
+ document.getElementById('profileGreeting').textContent=profile.name?'Welcome, '+profile.name+' ♡':'';
+ const preview=document.getElementById('profilePreview');
+ if(profile.photo){preview.src=profile.photo;preview.style.display='block'}else{preview.style.display='none'}
+}
+document.getElementById('profilePhoto').onchange=function(){
+ const file=this.files[0];if(!file)return;
+ if(!file.type.startsWith('image/')){alert('Please choose an image.');return}
+ if(file.size>3*1024*1024){alert('Choose an image smaller than 3 MB.');this.value='';return}
+ const reader=new FileReader();
+ reader.onload=e=>{profile.photo=e.target.result;showProfile()};
+ reader.readAsDataURL(file);
+};
+function saveProfile(){
+ profile.name=document.getElementById('profileName').value.trim();
+ profile.birthday=document.getElementById('profileBirthday').value;
+ profile.bio=document.getElementById('profileBio').value.trim();
+ try{save('mgooProfile',profile);showProfile();alert('Profile saved ♡')}
+ catch(e){alert('Storage is full. Try a smaller profile photo.')}
+}
+
+// THEMES
+function setTheme(theme){
+ if(!['dark','pink','wine','light'].includes(theme))return;
+ document.body.dataset.theme=theme;
+ localStorage.setItem('mgooTheme',theme);
+ document.getElementById('themeMessage').textContent='Theme changed successfully ♡';
+}
+function loadTheme(){
+ const theme=localStorage.getItem('mgooTheme')||'dark';
+ document.body.dataset.theme=['dark','pink','wine','light'].includes(theme)?theme:'dark';
+}
+
+// REMINDERS
+let reminders=load('mgooReminders',[]);
+function addReminder(){
+ const title=document.getElementById('reminderTitle').value.trim();
+ const date=document.getElementById('reminderDate').value;
+ const time=document.getElementById('reminderTime').value;
+ if(!title||!date||!time){alert('Please complete all reminder fields.');return}
+ const due=new Date(date+'T'+time);
+ if(Number.isNaN(due.getTime())||due.getTime()<=Date.now()){alert('Please choose a future date and time.');return}
+ reminders.push({title,date,time,completed:false,notified:false});
+ save('mgooReminders',reminders);
+ document.getElementById('reminderTitle').value='';
+ document.getElementById('reminderDate').value='';
+ document.getElementById('reminderTime').value='';
+ showReminders();
+}
+function showReminders(){
+ const list=document.getElementById('reminderList');list.innerHTML='<h3>My reminders</h3>';
+ reminders.forEach((item,index)=>{
+  const div=document.createElement('div');div.className='entry';
+  const title=document.createElement('strong');title.textContent=item.title;
+  const date=document.createElement('p');date.textContent=item.date+' • '+item.time;
+  const status=document.createElement('p');status.className='sub';status.textContent=item.completed?'Completed ♡':'Upcoming';
+  const complete=document.createElement('button');complete.textContent=item.completed?'Undo':'Complete';
+  complete.onclick=()=>{reminders[index].completed=!reminders[index].completed;save('mgooReminders',reminders);showReminders()};
+  const del=document.createElement('button');del.textContent='Delete';del.className='delete';del.style.marginLeft='7px';
+  del.onclick=()=>{reminders.splice(index,1);save('mgooReminders',reminders);showReminders()};
+  div.append(title,date,status,complete,del);list.appendChild(div);
+ });
+ if(!reminders.length)list.innerHTML+='<p class="sub">No reminders yet ♡</p>';
+}
+function checkReminders(){
+ let changed=false;
+ reminders.forEach(item=>{
+  if(item.completed||item.notified)return;
+  const due=new Date(item.date+'T'+item.time);
+  if(!Number.isNaN(due.getTime())&&Date.now()>=due.getTime()){
+   item.notified=true;changed=true;alert('MGOO REMINDER ♡\n'+item.title);
+  }
+ });
+ if(changed){save('mgooReminders',reminders);showReminders()}
+}
+
+// BACKUP
+const backupKeys=['mgooTasks','mgooHabits','mgooHabitChecks','mgooMoods','mgooDiaries','mgooGoals','mgooFinances','mgooBudgets','mgooProfile','mgooTheme','mgooReminders'];
+function exportData(){
+ try{
+  const backup={app:'MGOO',version:6,exportedAt:new Date().toISOString(),data:{}};
+  backupKeys.forEach(key=>{const value=localStorage.getItem(key);if(value!==null)backup.data[key]=JSON.parse(value)});
+  const file=new Blob([JSON.stringify(backup,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(file),link=document.createElement('a');
+  link.href=url;link.download='MGOO-Backup-'+dateKey(new Date())+'.json';
+  document.body.appendChild(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+ }catch(e){alert('Could not create backup.')}
+}
+function importData(){
+ const input=document.getElementById('backupFile'),file=input.files[0];
+ if(!file){alert('Please select a backup file.');return}
+ const reader=new FileReader();
+ reader.onload=e=>{
+  try{
+   const backup=JSON.parse(e.target.result);
+   if(backup.app!=='MGOO'||!backup.data||typeof backup.data!=='object'||Array.isArray(backup.data))throw new Error('Invalid');
+   if(!confirm('Restore this MGOO backup? Existing MGOO data will be replaced.'))return;
+   backupKeys.forEach(key=>{
+    if(Object.prototype.hasOwnProperty.call(backup.data,key))localStorage.setItem(key,JSON.stringify(backup.data[key]));
+    else localStorage.removeItem(key);
+   });
+   alert('Backup restored! Please reload MGOO.');
+  }catch(err){alert('Invalid or unreadable backup file.')}
+ };
+ reader.readAsText(file);
+}
+
+// INITIALIZE
+showTasks();showHabits();showProfile();showReminders();loadTheme();
+setInterval(checkReminders,30000);
+checkReminders();
+</script>
+</body>
+</html>
